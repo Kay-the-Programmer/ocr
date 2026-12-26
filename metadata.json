@@ -1,0 +1,6 @@
+{
+  "name": "OptiTable",
+  "description": "Privacy-first client-side OCR and table extraction Progressive Web App. Extract text and structured tables locally in your browser and export to PDF, CSV, XLSX, DOCX, TXT, or JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
